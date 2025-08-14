@@ -1,0 +1,15 @@
+[package]
+name = "aptos"
+version = "1.0.0"
+authors = []
+
+[addresses]
+rewops = "0x5662bac14f60068fd1d7edf1a455badea57e32e0c63b9c8484d25fdf62b56b53"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
